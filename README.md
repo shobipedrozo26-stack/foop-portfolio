@@ -63,7 +63,7 @@ Write one short reflection for every Topic tile in Hurtado, in the same order. U
 ### Topic 2: Control Structures
 - **What I learned:** I learned how to control program flow and make decisions in code using 'if-else', loops, and nested loops.
 - **What was hard, and what helped:** Tracking conditions and loop logic in Turon Sales Tracker was challenging, while practicing with the E-Wallet Program helped get more comfortable with control flow.
-- **My best program here:** [link to the file](02-Control-Structures)
+- **My best program here:** [https://github.com/shobipedrozo26-stack/foop-portfolio/tree/f96531855de19db25192a8e73db11b7f0b7e0708/02-Control-Structures/Looping%20Statements%20(For%2C%20While%2C%20Do%20While)/E-Wallet%20Program](02-Control-Structures)
 
 ### Topic 3: Methods and Arrays
 - **What I learned:** I learned how to break programs into reusable methods and store multiple values cleanly using arrays.
