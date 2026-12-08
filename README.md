@@ -45,10 +45,13 @@ Before this strand, I thought programming looked cool. During the pandemic, I us
 Now, programming for me feels like a love-hate relationship. There have been plenty of times I got frustrated when my code refused to run even though my logic was right, only to realize I was missing a single semicolon. 
 
 ### The program I'm proudest of
+
 One of my best work is probably the Topic 2 - Scaffold, which is the "Complete the Else-if (Fare Discount)". I enjoyed coding this because it connects conditional logic to a real-world scenario. 
 
 ### The program that almost made me give up
+
 Definitely the Inheritance tile, I still haven't fully grasped the concept since our 2nd Term felt quite crammed, and I need more time to study on it on my own-but I know someday I'll be able to understand it completely.
+
 ---
 
 ## What I Learned in Each Topic
