@@ -71,7 +71,7 @@ Write one short reflection for every Topic tile in Hurtado, in the same order. U
 ### Topic 3: Methods and Arrays
 - **What I learned:** I learned how to break programs into reusable methods and store multiple values cleanly using arrays.
 - **What was hard, and what helped:** Handling conditions and array logic in Grade Classification felt tricky at first, and working through the Hands-on Activity made me see how they fit together.
-- **My best program here:** [link to the file](03-Methods-and-Arrays)
+- **My best program here:** [https://github.com/shobipedrozo26-stack/foop-portfolio/tree/52428b354b80da2c186096a07209fc73a6008247/03-Methods-and-Arrays/Grade%20Classificiation](03-Methods-and-Arrays)
 
 ### Topic 4: Classes and Objects
 - **What I learned:** I learned the basics of Object-Oriented Programming by creating classes, writing constructors, and applying encapsulation with getters and setters.
