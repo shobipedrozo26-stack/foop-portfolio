@@ -76,12 +76,12 @@ Write one short reflection for every Topic tile in Hurtado, in the same order. U
 ### Topic 4: Classes and Objects
 - **What I learned:** I learned the basics of Object-Oriented Programming by creating classes, writing constructors, and applying encapsulation with getters and setters.
 - **What was hard, and what helped:** The class structure and encapsulation in School CoopItem took extra thinking, and the more I worked on it made me understand the setup better.
-- **My best program here:** [link to the file](04-Classes-and-Objects)
+- **My best program here:** [https://github.com/shobipedrozo26-stack/foop-portfolio/tree/00c32b9471e7d1fbec194e54035fc4ca9cc13597/04-Classes-and-Objects/School%20Coop%20Item](04-Classes-and-Objects)
 
 ### Topic 5: Inheritance
 - **What I learned:** I learned how subclasses reuse and customize properties and methods from a superclass using 'extends' and methods overriding.
 - **What was hard, and what helped:** Extending School CoopItem (Inheritance) and getting it right was tricky, but comparing the parent and child class side by side helped me follow how it works.
-- **My best program here:** [link to the file](05-Inheritance)
+- **My best program here:** [https://github.com/shobipedrozo26-stack/foop-portfolio/tree/00c32b9471e7d1fbec194e54035fc4ca9cc13597/05-Inheritance/School%20Coop%20Item%20(Inheritance)](05-Inheritance)
 
 ---
 
