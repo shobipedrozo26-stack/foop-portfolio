@@ -58,7 +58,7 @@ Definitely the Inheritance tile, I still haven't fully grasped the concept since
 
 ## What I Learned in Each Topic
 
-Write one short reflection for every Topic tile in Hurtado, in the same order. Use the same three bullets each time.
+
 
 ### Topic 1: Java Basics
 - **What I learned:** I learned the fundamentals of writing a simple Java program-declaring variables, using operators, taking user input, and formatting output.
