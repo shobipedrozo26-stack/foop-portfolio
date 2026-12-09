@@ -6,6 +6,7 @@ Grade 12 Pre-CS student who designs databases and canva graphics.
 
 
 **School:** Ateneo de Davao University Senior High School
+
 **Course:** Fundamentals of Object-Oriented Programming (Java)
 **School Year:** 2026-2027
 
