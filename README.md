@@ -1,8 +1,8 @@
 # foop-portfolio
 
-# [Shobi M. Pedrozo]: FOOP Portfolio
+# Shobi M. Pedrozo: FOOP Portfolio
 
-Grade 12 Pre-CS student who designs databases and canva graphics.
+> Grade 12 Pre-CS student who designs databases and canva graphics.
 
 
 **School:** Ateneo de Davao University Senior High School
@@ -15,7 +15,7 @@ Grade 12 Pre-CS student who designs databases and canva graphics.
 
 ## About Me
 
-Hi! I'm **[Shobi M. Pedrozo]**, an outgoing storyteller who loves curating fashion and lifestyle finds, and diving into creative projects. Outside of busy days, I recharge with good music, skincare routine, and discovering great food spots around Davao City. In college, I hope to pursue either Data Science or Information Technology to turn my curioity into real-world tech solutions.
+Hi! I'm **Shobi M. Pedrozo**, an outgoing storyteller who loves curating fashion and lifestyle finds, and diving into creative projects. Outside of busy days, I recharge with good music, skincare routine, and discovering great food spots around Davao City. In college, I hope to pursue either Data Science or Information Technology to turn my curioity into real-world tech solutions.
 
 ---
 
